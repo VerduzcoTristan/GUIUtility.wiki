@@ -86,4 +86,4 @@ Here is an example of the class in use:
         }
     }
 
-That's all for this guide! For the next steps head over to [Creating Your First GUI](Creating-your-first-GUI)
+That's all for this guide! For the next steps head on over to [Creating Your First GUI](Creating-your-first-GUI)

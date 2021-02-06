@@ -46,6 +46,9 @@ Here is an example of the class in action:
 		//Runs when your item is clicked
         @Override
         public void onClick(InventoryClickEvent event) {
+
+            this.isAuthorized = !this.isAuthorized;
+
             Player player = (Player) event.getWhoClicked();
     
             String msg;

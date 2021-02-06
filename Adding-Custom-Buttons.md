@@ -64,3 +64,5 @@ Here is an example of the class in action:
 	    }
         }
     }
+
+Now that you know all the essential things that make up a well made GUI, its about time to [open it](Opening-your-GUI) now isn't it?

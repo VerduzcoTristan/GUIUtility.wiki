@@ -2,7 +2,7 @@
 You can copy the classes directly into your project (4.4KB).
 
 ## Getting Started
-To begin, store an instance of the GUIManager class in your main class. You are going to use this class for opening inventories. It also stores and tracks all active GUI instances.
+To begin, store an instance of the [GUIManager](https://github.com/VerduzcoTristan/GUIUtility/blob/main/com/devmclovin/gui/GUIManager.java) class in your main class. You are going to use this class for opening inventories. It also stores and tracks all active GUI instances.
 
 I recommend setting up your main class something like this:
 

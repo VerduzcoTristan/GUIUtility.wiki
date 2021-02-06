@@ -63,3 +63,5 @@ Here is an example of the class in use:
         {
         }
     }
+
+And that's it! You made your GUI! Now its time to [add your own custom buttons](adding-custom-buttons)!

@@ -1,4 +1,4 @@
-## Adding your own custom buttons
+## Add your own custom buttons
 You probably want to make your own functions for when the GUI, that's kind of the whole point right? To create an item with custom functions, you need to use the [Entry](https://github.com/VerduzcoTristan/GUIUtility/blob/main/com/devmclovin/gui/Entry.java) interface.
 
 Here is an example of the class in action:

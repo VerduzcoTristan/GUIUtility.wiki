@@ -18,5 +18,6 @@ I recommend setting up your main class something like this:
         public GUIManager getGUI() {
             return this.gui
         }
+    }
 
 That's all for this guide! For the next steps head on over to [Creating Your First GUI](Creating-your-first-GUI)

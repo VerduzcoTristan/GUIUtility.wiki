@@ -1,0 +1,70 @@
+## Installation
+You can copy the classes directly into your project (4.4KB).
+
+## Getting Started
+To begin, store an instance of the GUIManager class in your main class. You are going to use this class for opening inventories. It also stores and tracks all active GUI instances.
+I recommend setting up your main class something like this:
+
+
+
+
+    public class BlockGUI implements GUI
+    {
+        private Inventory inventory;
+    
+        private List<Entry> entries;
+
+		//The unique identifier for your gui
+        @Override
+        public String getIdentifier()
+        {
+            return "blockmenu";
+        }
+    
+		//List of a GUI's inventory entries
+		//We will cover this later on
+        @Override
+        public List<Entry> getEntries()
+        {
+            return this.entries;
+        }
+    
+        @Override
+        public Inventory getInventory()
+        {
+            return this.inventory;
+        }
+    
+        @Override
+        public void setInventory(Inventory inventory)
+        {
+            this.inventory = inventory;
+        }
+    
+		//This is the size of your GUI menu
+		//Value must be a factor of 9
+        @Override
+        public int getSize()
+        {
+            return 27;
+        }
+    
+		//The title that will display at the top of the GUI
+        @Override
+        public String getTitle()
+        {
+            return "&cBlock Menu";
+        }
+    
+		//This will run when your inventory is opened
+        @Override
+        public void onOpen()
+        {
+        }
+    
+		//This will run when your inventory is closed
+        @Override
+        public void onClose()
+        {
+        }
+    }

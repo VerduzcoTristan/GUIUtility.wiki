@@ -1,0 +1,75 @@
+## Adding your own custom buttons
+You probably want to make your own functions for when the GUI, that's kind of the whole point right? To create an item with custom functions, you need to use the [Entry](https://github.com/VerduzcoTristan/GUIUtility/blob/main/com/devmclovin/gui/Entry.java) interface.
+
+Here is an example of the class in action:
+
+    public class AuthorizeEntry implements Entry
+    {
+        private boolean isAuthorized;
+    
+        public AuthorizeEntry(JavaPlugin plugin)
+        {
+            this.isAuthorized = plugin.isThisPlayerAuthorizedToDoWhateverItIsThatIAmCurrentlyTryingToDo();
+        }
+    
+		//Set the material of the item
+        @Override
+        public Material getType()
+        {
+            return this.isAuthorized ? Material.GREEN_WOOL : Material.RED_WOOL;
+        }
+    
+		//The name of the item in the GUI
+        @Override
+        public String getName()
+        {
+            return this.isAuthorized ? "&aAuthorized" : "&cNot Authorized";
+        }
+    
+		//The lore of your item
+        @Override
+        public List<String> getLore()
+        {
+            return null;
+        }
+    
+		//The number of items in the stack
+        @Override
+        public int getQuantity()
+        {
+            return 1;
+        }
+    
+		//The slot in the GUI inventory
+        @Override
+        public int getSlot()
+        {
+            return 13;
+        }
+    
+		//Runs when your item is clicked
+        @Override
+        public void onClick(InventoryClickEvent event)
+        {
+            Player player = (Player) event.getWhoClicked();
+    
+            String msg;
+            if (this.isAuthorized)
+            {
+                msg = "Awe man you aren't authorized now man"
+            } else
+            {
+                msg = "Sick bro you're authorized now"
+            }
+            player.sendMessage(title + msg.replaceAll("%player%", player.getName()));
+        }
+    
+		//Runs once every second
+        @Override
+        public void onUpdate()
+        {
+            for(all empty slots){
+				set random color glass pane
+			}
+        }
+    }

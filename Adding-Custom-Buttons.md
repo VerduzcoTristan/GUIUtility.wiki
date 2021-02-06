@@ -54,7 +54,7 @@ Here is an example of the class in action:
             } else {
                 msg = "Sick bro you're authorized now"
             }
-            player.sendMessage(title + msg.replaceAll("%player%", player.getName()));
+            player.sendMessage(msg);
         }
     
 	//Runs once every second

@@ -53,9 +53,9 @@ Here is an example of the class in action:
     
             String msg;
             if (this.isAuthorized) {
-                msg = "Awe man you aren't authorized now man"
-            } else {
                 msg = "Sick bro you're authorized now"
+            } else {
+                msg = "Awe man you aren't authorized now man"
             }
             player.sendMessage(msg);
         }

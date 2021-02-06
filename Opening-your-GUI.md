@@ -7,3 +7,5 @@ Here is an example:
 
     YourIncredibleGUI myGui = new MyIncredibleGUI(super, secret, stuff, here, man);
     YourMainClassInstance.getGui().open(player, myGui);
+
+Congrats, you're done! You made a fully functioning GUI!

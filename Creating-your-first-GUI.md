@@ -1,5 +1,5 @@
 ## Creating your first GUI
-The [GUI](GUI.java) class is the template for all GUI's. It holds all your buttons, open and close functions, and more.
+The [GUI](https://github.com/VerduzcoTristan/GUIUtility/blob/main/com/devmclovin/gui/GUI.java) class is the template for all GUI's. It holds all your buttons, open and close functions, and more.
 
 Here is an example of the class in use:
 

@@ -1,0 +1,9 @@
+##So you want to open your GUI...
+_Umm... Of course I want to open my GUI that's literally the whole reason I'm doing this. Stop wasting my time._
+Ok then, lets open your GUI. To open your GUI, you need to use that GUIManager that you put in your main class earlier. You can use the #open() method to open your GUI. 
+
+Here is an example: 
+
+
+    YourIncredibleGUI myGui = new MyIncredibleGUI(super, secret, stuff, here, man);
+    YourMainClassInstance.getGui().open(player, myGui);

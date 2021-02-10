@@ -1,7 +1,7 @@
 ## Add your own custom buttons
 You probably want to make your own functions for when the GUI, that's kind of the whole point right? To create an item with custom functions, you need to use the [Entry](https://github.com/VerduzcoTristan/GUIUtility/blob/main/com/devmclovin/gui/Entry.java) interface
 
-Entry's update once every second, so if you have items that need to change the type, lore, name, or any other value you can do it by changing the value that is returned in the get method. The #onUpdate() method is also run every second if you want to make updating items. _note: items update automatically, the method is for other code you want to run along side update. So say, changing the item returned in the #getType() method when the player clicks the item will update automatically._
+Entry's update once every second, so if you have items that need to change the type, lore, name, or any other value you can do it by changing the value that is returned in the get method. The #onUpdate() method is also run every second if you want to make updating items. _note: items update automatically, the #onUpdate() method is for other code you want to run along side update. So say, changing the item returned in the #getType() method when the player clicks the item will update automatically._
 
 Here is an example of the class in action:
 

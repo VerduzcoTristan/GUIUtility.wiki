@@ -5,7 +5,7 @@ Ok then, lets open your GUI. To open your GUI, you need to use that [GUIManager]
 
 Here is an example: 
 
-
+    //myGui is a child of the GUI class
     YourIncredibleGUI myGui = new MyIncredibleGUI(super, secret, stuff, here, man);
     YourMainClassInstance.getGui().open(player, myGui);
 

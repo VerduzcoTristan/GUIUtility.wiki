@@ -20,4 +20,4 @@ I recommend setting up your main class something like this:
         }
     }
 
-That's all for this guide! For the next steps head on over to [Creating Your First GUI](Creating-your-first-GUI)
+Next you need to [create your GUI](Creating-your-first-GUI)

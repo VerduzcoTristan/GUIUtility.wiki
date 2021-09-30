@@ -1,5 +1,5 @@
 Welcome to the GUIUtility 1.0 wiki!
-# v2 wiki in the works
+**v2 wiki in the works**
 
 * [Introduction for developers](developer-introduction)
 * [How to create your own GUI](creating-your-first-gui)

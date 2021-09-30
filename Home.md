@@ -1,6 +1,6 @@
 Welcome to the GUIUtility 1.0 wiki!
 
-**### OUTDATED**
+### **OUTDATED**
 
 **v2 wiki in the works**
 

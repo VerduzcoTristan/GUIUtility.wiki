@@ -14,13 +14,13 @@ Here is an example of the class in use:
             super(size, title);
         }
 
-	//This will run when your inventory is opened
+	    //This will run when your inventory is opened
         @Override
         public void onOpen(InventoryOpenEvent event)
         {
         }
     
-	//This will run when your inventory is closed
+	    //This will run when your inventory is closed
         @Override
         public void onClose(InventoryCloseEvent event)
         {

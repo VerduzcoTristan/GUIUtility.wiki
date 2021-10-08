@@ -8,7 +8,7 @@ Here is an example of the class in use:
 
     public class BlockGUI implements GUI {
     
-        public Menu(int size, String title)
+        public BlockGUI(int size, String title)
         {
             //This line is required
             super(size, title);

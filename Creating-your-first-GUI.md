@@ -10,20 +10,24 @@ Here is an example of the class in use:
     
         public BlockGUI(int size, String title)
         {
-            //This line is required
+            // This line is required
             super(size, title);
+
+            // Your code here
         }
 
-	    //This will run when your inventory is opened
+	    // This will run when your inventory is opened
         @Override
         public void onOpen(InventoryOpenEvent event)
         {
+            // Your code here
         }
     
 	    //This will run when your inventory is closed
         @Override
         public void onClose(InventoryCloseEvent event)
         {
+            // Your code here
         }
     }
 

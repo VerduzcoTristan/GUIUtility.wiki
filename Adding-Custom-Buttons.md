@@ -7,7 +7,7 @@ Here is an example of the class in action:
     
         public HealEntry(Material material, int slot)
         {
-            // Not required, but allows for easy implementation
+            // Not required, but allows for simple implementation
             super(material, slot);
             this.name = "&6&lHeal";
             this.quantity = 64;

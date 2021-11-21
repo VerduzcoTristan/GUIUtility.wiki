@@ -10,7 +10,7 @@ Here is an example of the class in use:
     
         public BlockGUI(int size, String title)
         {
-            // This line is required
+            // Not required, but allows for simple implementation
             super(size, title);
 
             // Your code here

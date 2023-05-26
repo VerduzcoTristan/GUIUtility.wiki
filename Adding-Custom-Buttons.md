@@ -13,6 +13,7 @@ Here is an example of the class in action:
             this.lore.add("&r&6&lbitch");
         }
 
+        // Runs when your item/button is clicked
         @Override
         public void onClick(InventoryClickEvent event)
         {

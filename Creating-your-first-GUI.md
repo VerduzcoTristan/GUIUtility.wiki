@@ -12,7 +12,7 @@ Here is an example of the class in use:
         {
             // Not required, but allows for simple implementation
             super(size, title);
-
+            this.entries.add(new HealEntry(Material.GOLDEN_APPLE, 14));
             // Your code here
         }
 

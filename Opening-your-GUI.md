@@ -5,7 +5,7 @@ Ok then, lets open your GUI. To open your GUI, you need to use the [GUI](https:/
 
 Here is an example: 
 ```java
-    //BlockGUI is a child of the GUI class
+    //BlockGUI is a child/subclass of the GUI class
     BlockGUI = new BlockGUI (size, title);
     GUI.openGUI(player, myGui, plugin);
 ```

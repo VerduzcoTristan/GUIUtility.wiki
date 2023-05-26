@@ -25,7 +25,7 @@ Here is an example of the class in action:
     }
 
 ## Add Entry to GUI
-Now we need to add this entry to our GUI. This line goes after invoking the parent constructor.
+Now we need to add this entry to our GUI. This line goes after invoking the super/parent constructor in your gui class.
 
         this.entries.add(new HealEntry(Material.GOLDEN_APPLE, 14));
 

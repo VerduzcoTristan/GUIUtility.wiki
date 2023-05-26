@@ -2,7 +2,7 @@
 You probably want to make your own functions for when the GUI, that's kind of the whole point right? To create an item with custom functions, you need to use the [Entry](https://github.com/VerduzcoTristan/GUIUtility/blob/main/Entry.java) class
 
 Here is an example of the class in action:
-
+``` java
     public class HealEntry implements Entry {
     
         public HealEntry(Material material, int slot)
@@ -23,11 +23,11 @@ Here is an example of the class in action:
             player.sendMessage("Healed");
         }
     }
-
+```
 ## Add Entry to GUI
-Now we need to add this entry to our GUI. This line goes after invoking the super/parent constructor in your gui class.
-
+Now we need to add this entry to our GUI. This line goes after invoking the super/parent constructor in your gui class. [Example here](https://github.com/VerduzcoTristan/GUIUtility/wiki/Creating-your-first-GUI)
+```java
         this.entries.add(new HealEntry(Material.GOLDEN_APPLE, 14));
-
+```
 
 Now that you know all the essential things that make up a well made GUI, its about time to [open it](Opening-your-GUI) now isn't it?

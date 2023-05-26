@@ -3,12 +3,11 @@ You probably want to make your own functions for when the GUI, that's kind of th
 
 Here is an example of the class in action:
 
-    public class AuthorizeEntry implements Entry {
+    public class HealEntry implements Entry {
     
         public HealEntry(Material material, int slot)
         {
-            // Not required, but allows for simple implementation
-            super(material, slot);
+            super(material, slot); // Not required, but allows for simple implementation
             this.name = "&6&lHeal";
             this.quantity = 64;
             this.lore.add("&r&6&lbitch");
